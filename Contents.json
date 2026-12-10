@@ -3188,174 +3188,6 @@
 		},
 		{
 			"Plate" : {
-				"Hash" : "4f261df4b5974a4c41bf2e98dd6ce26f",
-				"Address" : "zxp9tQor_Plate.png",
-				"ExIsFront" : False
-			},
-			"AdaptiveInFront" : True,
-			"Name" : "もか＆べじ",
-			"Author" : "Mocha",
-			"Package" : "05",
-			"IsUnlockable" : False,
-			"FPS" : 1,
-			"IsLocalizable" : True
-		},
-		{
-			"Plate" : {
-				"Hash" : "1fc1ba294e92b385befac149c1cdefef",
-				"Address" : "PMgj3Ftxc_Plate.png",
-				"ExIsFront" : False
-			},
-			"AdaptiveInFront" : True,
-			"Name" : "柊紫星＆おみず",
-			"Author" : "Mocha",
-			"Package" : "05",
-			"IsUnlockable" : False,
-			"FPS" : 1,
-			"IsLocalizable" : True
-		},
-		{
-			"Plate" : {
-				"Hash" : "5a84a7471b7517d7056ee574f8428275",
-				"Address" : "xhDYgPMb_Plate.png",
-				"ExIsFront" : False
-			},
-			"AdaptiveInFront" : True,
-			"Name" : "いぇすりる＆鈴ヶ森リン",
-			"Author" : "Mocha",
-			"Package" : "05",
-			"IsUnlockable" : False,
-			"FPS" : 1,
-			"IsLocalizable" : True
-		},
-		{
-			"Plate" : {
-				"Hash" : "0ea62ef19db8b22b14108e6aefde9dc2",
-				"Address" : "RTNgUp5nb_Plate.png",
-				"ExIsFront" : False
-			},
-			"AdaptiveInFront" : True,
-			"Name" : "れみりあ＆エドガー",
-			"Author" : "Mocha",
-			"Package" : "05",
-			"IsUnlockable" : False,
-			"FPS" : 1,
-			"IsLocalizable" : True
-		},
-		{
-			"Plate" : {
-				"Hash" : "d5c077339f15e1a2bc276fa7348768ac",
-				"Address" : "4oFh1aSCb_Plate.png",
-				"ExIsFront" : False
-			},
-			"AdaptiveInFront" : True,
-			"Name" : "黒岩白兎＆四ヶ岳八幡宮",
-			"Author" : "Mocha",
-			"Package" : "05",
-			"IsUnlockable" : False,
-			"FPS" : 1,
-			"IsLocalizable" : True
-		},
-		{
-			"Plate" : {
-				"Hash" : "c4edb9e66fbabde7f477e5ad0e682b88",
-				"Address" : "qu9cTIBBb_Plate.png",
-				"ExIsFront" : False
-			},
-			"AdaptiveInFront" : True,
-			"Name" : "誰彼らん＆ぐっち",
-			"Author" : "Mocha",
-			"Package" : "05",
-			"IsUnlockable" : False,
-			"FPS" : 1,
-			"IsLocalizable" : True
-		},
-		{
-			"Plate" : {
-				"Hash" : "3181746e23649cb474fedc80414e0d59",
-				"Address" : "DQ89zawDb_Plate.png",
-				"ExIsFront" : False
-			},
-			"AdaptiveInFront" : True,
-			"Name" : "トキマモ＆ユグド・リベル",
-			"Author" : "Mocha",
-			"Package" : "05",
-			"IsUnlockable" : False,
-			"FPS" : 1,
-			"IsLocalizable" : True
-		},
-		{
-			"Plate" : {
-				"Hash" : "2d7f57457ca2d54eac5671cd141d5237",
-				"Address" : "jWh6oBeuc_Plate.png",
-				"ExIsFront" : False
-			},
-			"AdaptiveInFront" : True,
-			"Name" : "ゆーなお＆いちごもち",
-			"Author" : "Mocha",
-			"Package" : "05",
-			"IsUnlockable" : False,
-			"FPS" : 1,
-			"IsLocalizable" : True
-		},
-		{
-			"Plate" : {
-				"Hash" : "515b15e3afb69072d4002370421facf2",
-				"Address" : "DdNyw881b_Plate.png",
-				"ExIsFront" : False
-			},
-			"AdaptiveInFront" : True,
-			"Name" : "みなこ＆ミタラン",
-			"Author" : "Mocha",
-			"Package" : "05",
-			"IsUnlockable" : False,
-			"FPS" : 1,
-			"IsLocalizable" : True
-		},
-		{
-			"Plate" : {
-				"Hash" : "89ce962d3d7a7cf2d4bbb63bd98475d9",
-				"Address" : "o5rD0QQtc_Plate.png",
-				"ExIsFront" : False
-			},
-			"AdaptiveInFront" : True,
-			"Name" : "月島エト＆ねむみんなめむみん",
-			"Author" : "Mocha",
-			"Package" : "05",
-			"IsUnlockable" : False,
-			"FPS" : 1,
-			"IsLocalizable" : True
-		},
-		{
-			"Plate" : {
-				"Hash" : "ee9425feeb1d9d3b9873f58a174ac3b4",
-				"Address" : "9SbNzfJX_Plate.png",
-				"ExIsFront" : False
-			},
-			"AdaptiveInFront" : True,
-			"Name" : "コヨミン＆ココア村長",
-			"Author" : "Mocha",
-			"Package" : "05",
-			"IsUnlockable" : False,
-			"FPS" : 1,
-			"IsLocalizable" : True
-		},
-		{
-			"Plate" : {
-				"Hash" : "be0bd224fadc5a16565a17582277bada",
-				"Address" : "Bo2PgaBN_Plate.png",
-				"ExIsFront" : False
-			},
-			"AdaptiveInFront" : True,
-			"Name" : "ヒョー＆鮪なつこ",
-			"Author" : "Mocha",
-			"Package" : "05",
-			"IsUnlockable" : False,
-			"FPS" : 1,
-			"IsLocalizable" : True
-		},
-		{
-			"Plate" : {
 				"Hash" : "e99d0f9fbd77aece1cdeb7934b661fb8",
 				"Address" : "6TbtONDjc_Plate.png",
 				"ExIsFront" : False
@@ -3364,6 +3196,160 @@
 			"Name" : "Happy_Birthday_！",
 			"Author" : "Mocha",
 			"Package" : "01",
+			"IsUnlockable" : False,
+			"FPS" : 1,
+			"IsLocalizable" : True
+		},
+		{
+			"Plate" : {
+				"Hash" : "b18e15f08a2fe5b2c7c9ffaa0a055de7",
+				"Address" : "06xuDtw_Plate.png",
+				"ExIsFront" : False
+			},
+			"AdaptiveInFront" : True,
+			"Name" : "もかべじ",
+			"Author" : "Mocha",
+			"Package" : "05",
+			"IsUnlockable" : False,
+			"FPS" : 1,
+			"IsLocalizable" : True
+		},
+		{
+			"Plate" : {
+				"Hash" : "46ac4a887d4d2b0c57a129830e25749b",
+				"Address" : "VQvV6KMc_Plate.png",
+				"ExIsFront" : False
+			},
+			"AdaptiveInFront" : True,
+			"Name" : "おみず柊紫星",
+			"Author" : "Mocha",
+			"Package" : "05",
+			"IsUnlockable" : False,
+			"FPS" : 1,
+			"IsLocalizable" : True
+		},
+		{
+			"Plate" : {
+				"Hash" : "b4f58888257a7a7ae276b6bd1ec628ee",
+				"Address" : "LO9NfZGw_Plate.png",
+				"ExIsFront" : False
+			},
+			"AdaptiveInFront" : True,
+			"Name" : "マテライザーめい",
+			"Author" : "Mocha",
+			"Package" : "05",
+			"IsUnlockable" : False,
+			"FPS" : 1,
+			"IsLocalizable" : True
+		},
+		{
+			"Plate" : {
+				"Hash" : "622218d3ada6bb79a750df9a285830e6",
+				"Address" : "bPSw5w3Qb_Plate.png",
+				"ExIsFront" : False
+			},
+			"AdaptiveInFront" : True,
+			"Name" : "椎名雪花ホビーニック",
+			"Author" : "Mocha",
+			"Package" : "05",
+			"IsUnlockable" : False,
+			"FPS" : 1,
+			"IsLocalizable" : True
+		},
+		{
+			"Plate" : {
+				"Hash" : "c3a54fb12ce5d640486f64258501de97",
+				"Address" : "ryuZYVhv_Plate.png",
+				"ExIsFront" : False
+			},
+			"AdaptiveInFront" : True,
+			"Name" : "いぇすりるばんちゃん",
+			"Author" : "Mocha",
+			"Package" : "05",
+			"IsUnlockable" : False,
+			"FPS" : 1,
+			"IsLocalizable" : True
+		},
+		{
+			"Plate" : {
+				"Hash" : "ea86405bbb464ddd51ea4c5f0e634798",
+				"Address" : "GNTl41F2_Plate.png",
+				"ExIsFront" : False
+			},
+			"AdaptiveInFront" : True,
+			"Name" : "れみりあエドガー",
+			"Author" : "Mocha",
+			"Package" : "05",
+			"IsUnlockable" : False,
+			"FPS" : 1,
+			"IsLocalizable" : True
+		},
+		{
+			"Plate" : {
+				"Hash" : "4d55d0fd3560fb3bf20105c6b0b43f21",
+				"Address" : "RI6Hzs4l_Plate.png",
+				"ExIsFront" : False
+			},
+			"AdaptiveInFront" : True,
+			"Name" : "トキマモ_ユグド・リベル",
+			"Author" : "Mocha",
+			"Package" : "05",
+			"IsUnlockable" : False,
+			"FPS" : 1,
+			"IsLocalizable" : True
+		},
+		{
+			"Plate" : {
+				"Hash" : "9e77e54d1af850a103cdbce160982856",
+				"Address" : "jzhOL7Kdb_Plate.png",
+				"ExIsFront" : False
+			},
+			"AdaptiveInFront" : True,
+			"Name" : "King_Joeくらりす",
+			"Author" : "Mocha",
+			"Package" : "05",
+			"IsUnlockable" : False,
+			"FPS" : 1,
+			"IsLocalizable" : True
+		},
+		{
+			"Plate" : {
+				"Hash" : "9521cf92e13b3ff0aa511f5a87bf5cf9",
+				"Address" : "TjTTNEsKb_Plate.png",
+				"ExIsFront" : False
+			},
+			"AdaptiveInFront" : True,
+			"Name" : "りーすた_桜ふくろう",
+			"Author" : "Mocha",
+			"Package" : "05",
+			"IsUnlockable" : False,
+			"FPS" : 1,
+			"IsLocalizable" : True
+		},
+		{
+			"Plate" : {
+				"Hash" : "cfe08d343aa5f5450ce58d148b76f160",
+				"Address" : "cxEJdy5Z_Plate.png",
+				"ExIsFront" : False
+			},
+			"AdaptiveInFront" : True,
+			"Name" : "な。ぺぴゅう",
+			"Author" : "Mocha",
+			"Package" : "05",
+			"IsUnlockable" : False,
+			"FPS" : 1,
+			"IsLocalizable" : True
+		},
+		{
+			"Plate" : {
+				"Hash" : "a5630cff856160b85b1021ea13ad00b2",
+				"Address" : "tdpqqejg_Plate.png",
+				"ExIsFront" : False
+			},
+			"AdaptiveInFront" : True,
+			"Name" : "ELMAS_Ｕ次郎",
+			"Author" : "Mocha",
+			"Package" : "05",
 			"IsUnlockable" : False,
 			"FPS" : 1,
 			"IsLocalizable" : True
