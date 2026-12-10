@@ -20,7 +20,7 @@
 			"LongNeckCostume" : True,
 			"Name" : "もからって",
 			"Author" : "あやちゃん",
-			"Package" : "01",
+			"Package" : "01mo",
 			"IsUnlockable" : False,
 			"FPS" : 1,
 			"IsLocalizable" : True
@@ -44,7 +44,7 @@
 			"LongNeckCostume" : True,
 			"Name" : "Itoko",
 			"Author" : "あやちゃん",
-			"Package" : "01",
+			"Package" : "01mo",
 			"IsUnlockable" : False,
 			"FPS" : 1,
 			"IsLocalizable" : True
@@ -68,7 +68,7 @@
 			"LongNeckCostume" : True,
 			"Name" : "勇者ろっと",
 			"Author" : "あやちゃん",
-			"Package" : "01",
+			"Package" : "01mo",
 			"IsUnlockable" : False,
 			"FPS" : 1,
 			"IsLocalizable" : True
@@ -92,7 +92,7 @@
 			"LongNeckCostume" : True,
 			"Name" : "あふぃ",
 			"Author" : "あやちゃん",
-			"Package" : "01",
+			"Package" : "01mo",
 			"IsUnlockable" : False,
 			"FPS" : 1,
 			"IsLocalizable" : True
@@ -116,7 +116,7 @@
 			"LongNeckCostume" : True,
 			"Name" : "あや",
 			"Author" : "あや",
-			"Package" : "01",
+			"Package" : "01mo",
 			"IsUnlockable" : False,
 			"FPS" : 1,
 			"IsLocalizable" : True
@@ -145,7 +145,7 @@
 			"LongNeckCostume" : True,
 			"Name" : "楠木瑞羽",
 			"Author" : "白州いるか",
-			"Package" : "01",
+			"Package" : "01mo",
 			"IsUnlockable" : False,
 			"FPS" : 1,
 			"IsLocalizable" : True
@@ -169,7 +169,7 @@
 			"LongNeckCostume" : True,
 			"Name" : "おみず",
 			"Author" : "U次郎",
-			"Package" : "01",
+			"Package" : "01mo",
 			"IsUnlockable" : False,
 			"FPS" : 1,
 			"IsLocalizable" : True
@@ -194,7 +194,7 @@
 			"MainItem" : "柊紫星２",
 			"Name" : "柊紫星",
 			"Author" : "U次郎",
-			"Package" : "01",
+			"Package" : "01mo",
 			"IsUnlockable" : False,
 			"FPS" : 1,
 			"IsLocalizable" : True
@@ -223,7 +223,7 @@
 			"LongNeckCostume" : True,
 			"Name" : "ややま",
 			"Author" : "U次郎",
-			"Package" : "01",
+			"Package" : "01mo",
 			"IsUnlockable" : False,
 			"FPS" : 1,
 			"IsLocalizable" : True
@@ -257,7 +257,7 @@
 			"LongNeckCostume" : True,
 			"Name" : "天魔執事長",
 			"Author" : "U次郎",
-			"Package" : "01",
+			"Package" : "01mo",
 			"IsUnlockable" : False,
 			"FPS" : 1,
 			"IsLocalizable" : True
@@ -281,7 +281,7 @@
 			"LongNeckCostume" : True,
 			"Name" : "いぇすりる",
 			"Author" : "U次郎",
-			"Package" : "01",
+			"Package" : "01mo",
 			"IsUnlockable" : False,
 			"FPS" : 1,
 			"IsLocalizable" : True
@@ -300,7 +300,7 @@
 			"LongNeckCostume" : True,
 			"Name" : "しゅんかんいとう",
 			"Author" : "U次郎",
-			"Package" : "01",
+			"Package" : "01mo",
 			"IsUnlockable" : False,
 			"FPS" : 1,
 			"IsLocalizable" : True
@@ -319,7 +319,7 @@
 			"LongNeckCostume" : True,
 			"Name" : "べじ",
 			"Author" : "U次郎",
-			"Package" : "01",
+			"Package" : "01mo",
 			"IsUnlockable" : False,
 			"FPS" : 1,
 			"IsLocalizable" : True
@@ -338,7 +338,7 @@
 			"LongNeckCostume" : True,
 			"Name" : "ちいかわ",
 			"Author" : "白州いるか",
-			"Package" : "02",
+			"Package" : "02ku",
 			"IsUnlockable" : False,
 			"FPS" : 1,
 			"IsLocalizable" : True
@@ -358,7 +358,7 @@
 			"MainItem" : "ちいかわ",
 			"Name" : "ハチワレ",
 			"Author" : "白州いるか",
-			"Package" : "02",
+			"Package" : "02ku",
 			"IsUnlockable" : False,
 			"FPS" : 1,
 			"IsLocalizable" : True
@@ -378,7 +378,7 @@
 			"MainItem" : "ちいかわ",
 			"Name" : "うさぎ",
 			"Author" : "白州いるか",
-			"Package" : "02",
+			"Package" : "02ku",
 			"IsUnlockable" : False,
 			"FPS" : 1,
 			"IsLocalizable" : True
@@ -402,7 +402,7 @@
 			"LongNeckCostume" : True,
 			"Name" : "GAYS",
 			"Author" : "U次郎",
-			"Package" : "03",
+			"Package" : "03U",
 			"IsUnlockable" : False,
 			"FPS" : 1,
 			"IsLocalizable" : True
@@ -421,7 +421,7 @@
 			"LongNeckCostume" : True,
 			"Name" : "ダック",
 			"Author" : "",
-			"Package" : "03",
+			"Package" : "03U",
 			"IsUnlockable" : False,
 			"FPS" : 1,
 			"IsLocalizable" : True
@@ -440,7 +440,7 @@
 			"LongNeckCostume" : True,
 			"Name" : "バカ",
 			"Author" : "U次郎",
-			"Package" : "03",
+			"Package" : "03U",
 			"IsUnlockable" : False,
 			"FPS" : 1,
 			"IsLocalizable" : True
@@ -464,7 +464,7 @@
 			"LongNeckCostume" : True,
 			"Name" : "強風オールバック",
 			"Author" : "U次郎",
-			"Package" : "03",
+			"Package" : "03U",
 			"IsUnlockable" : False,
 			"FPS" : 1,
 			"IsLocalizable" : True
@@ -488,7 +488,7 @@
 			"LongNeckCostume" : True,
 			"Name" : "今だけダブチ",
 			"Author" : "U次郎",
-			"Package" : "03",
+			"Package" : "03U",
 			"IsUnlockable" : False,
 			"FPS" : 1,
 			"IsLocalizable" : True
@@ -512,7 +512,7 @@
 			"LongNeckCostume" : True,
 			"Name" : "百合夜_あおい",
 			"Author" : "白州いるか",
-			"Package" : "01",
+			"Package" : "01mo",
 			"IsUnlockable" : False,
 			"FPS" : 1,
 			"IsLocalizable" : True
@@ -536,7 +536,7 @@
 			"LongNeckCostume" : True,
 			"Name" : "中村",
 			"Author" : "U次郎",
-			"Package" : "01",
+			"Package" : "01mo",
 			"IsUnlockable" : False,
 			"FPS" : 1,
 			"IsLocalizable" : True
@@ -565,7 +565,7 @@
 			"LongNeckCostume" : True,
 			"Name" : "ちぇるの",
 			"Author" : "あやちゃん",
-			"Package" : "01",
+			"Package" : "01mo",
 			"IsUnlockable" : False,
 			"FPS" : 1,
 			"IsLocalizable" : True
@@ -589,7 +589,7 @@
 			"LongNeckCostume" : True,
 			"Name" : "ながつか",
 			"Author" : "U次郎",
-			"Package" : "01",
+			"Package" : "01mo",
 			"IsUnlockable" : False,
 			"FPS" : 1,
 			"IsLocalizable" : True
@@ -618,7 +618,7 @@
 			"LongNeckCostume" : True,
 			"Name" : "マテウス2",
 			"Author" : "白州いるか",
-			"Package" : "01",
+			"Package" : "01mo",
 			"IsUnlockable" : False,
 			"FPS" : 1,
 			"IsLocalizable" : True
@@ -642,7 +642,7 @@
 			"LongNeckCostume" : True,
 			"Name" : "もからって・新",
 			"Author" : "あやちゃん",
-			"Package" : "01",
+			"Package" : "01mo",
 			"IsUnlockable" : False,
 			"FPS" : 1,
 			"IsLocalizable" : True
@@ -666,7 +666,7 @@
 			"LongNeckCostume" : True,
 			"Name" : "ZEBAN",
 			"Author" : "U次郎",
-			"Package" : "01",
+			"Package" : "01mo",
 			"IsUnlockable" : False,
 			"FPS" : 1,
 			"IsLocalizable" : True
@@ -690,7 +690,7 @@
 			"LongNeckCostume" : True,
 			"Name" : "鈴ヶ森リン",
 			"Author" : "U次郎",
-			"Package" : "01",
+			"Package" : "01mo",
 			"IsUnlockable" : False,
 			"FPS" : 1,
 			"IsLocalizable" : True
@@ -714,7 +714,7 @@
 			"LongNeckCostume" : True,
 			"Name" : "らった",
 			"Author" : "U次郎",
-			"Package" : "03",
+			"Package" : "03U",
 			"IsUnlockable" : False,
 			"FPS" : 1,
 			"IsLocalizable" : True
@@ -753,7 +753,7 @@
 			"LongNeckCostume" : True,
 			"Name" : "セオノ",
 			"Author" : "セオノ",
-			"Package" : "01",
+			"Package" : "01mo",
 			"IsUnlockable" : False,
 			"FPS" : 1,
 			"IsLocalizable" : True
@@ -782,7 +782,7 @@
 			"LongNeckCostume" : True,
 			"Name" : "natsume",
 			"Author" : "U次郎",
-			"Package" : "01",
+			"Package" : "01mo",
 			"IsUnlockable" : False,
 			"FPS" : 1,
 			"IsLocalizable" : True
@@ -801,7 +801,7 @@
 			"LongNeckCostume" : True,
 			"Name" : "ｴｯﾎｴｯﾎ",
 			"Author" : "U次郎",
-			"Package" : "03",
+			"Package" : "03U",
 			"IsUnlockable" : False,
 			"FPS" : 1,
 			"IsLocalizable" : True
@@ -831,7 +831,7 @@
 			"Name" : "もからってドラゴンズ",
 			"MainItem" : "ドラゴンズヘルム",
 			"Author" : "黒いるか",
-			"Package" : "02",
+			"Package" : "02ku",
 			"IsUnlockable" : False,
 			"FPS" : 1,
 			"IsLocalizable" : True
@@ -855,7 +855,7 @@
 			"LongNeckCostume" : True,
 			"Name" : "ごんちゃん",
 			"Author" : "U次郎",
-			"Package" : "01",
+			"Package" : "01mo",
 			"IsUnlockable" : False,
 			"FPS" : 1,
 			"IsLocalizable" : True
@@ -884,7 +884,7 @@
 			"LongNeckCostume" : True,
 			"Name" : "ドラゴンズヘルム",
 			"Author" : "黒いるか",
-			"Package" : "02",
+			"Package" : "02ku",
 			"IsUnlockable" : False,
 			"FPS" : 1,
 			"IsLocalizable" : True
@@ -903,7 +903,7 @@
 			"LongNeckCostume" : True,
 			"Name" : "モモンガ",
 			"Author" : "白州いるか",
-			"Package" : "02",
+			"Package" : "02ku",
 			"IsUnlockable" : False,
 			"FPS" : 1,
 			"IsLocalizable" : True
@@ -923,7 +923,7 @@
 			"MainItem" : "モモンガ",
 			"Name" : "ラッコ先生",
 			"Author" : "白州いるか",
-			"Package" : "02",
+			"Package" : "02ku",
 			"IsUnlockable" : False,
 			"FPS" : 1,
 			"IsLocalizable" : True
@@ -947,7 +947,7 @@
 			"LongNeckCostume" : True,
 			"Name" : "すうがくしゃ",
 			"Author" : "U次郎",
-			"Package" : "01",
+			"Package" : "01mo",
 			"IsUnlockable" : False,
 			"FPS" : 1,
 			"IsLocalizable" : True
@@ -971,7 +971,7 @@
 			"LongNeckCostume" : True,
 			"Name" : "白州いるか",
 			"Author" : "白州いるか",
-			"Package" : "01",
+			"Package" : "01mo",
 			"IsUnlockable" : False,
 			"FPS" : 1,
 			"IsLocalizable" : True
@@ -996,7 +996,7 @@
 			"MainItem" : "白州いるか",
 			"Name" : "白州いるか\(黒\)",
 			"Author" : "白州いるか",
-			"Package" : "01",
+			"Package" : "01mo",
 			"IsUnlockable" : False,
 			"FPS" : 1,
 			"IsLocalizable" : True
@@ -1015,7 +1015,7 @@
 			"LongNeckCostume" : True,
 			"Name" : "伝説の超いるか",
 			"Author" : "白州いるか",
-			"Package" : "02",
+			"Package" : "02ku",
 			"IsUnlockable" : False,
 			"FPS" : 1,
 			"IsLocalizable" : True
@@ -1034,7 +1034,7 @@
 			"LongNeckCostume" : True,
 			"Name" : "男",
 			"Author" : "白州いるか",
-			"Package" : "02",
+			"Package" : "02ku",
 			"IsUnlockable" : False,
 			"FPS" : 1,
 			"IsLocalizable" : True
@@ -1053,7 +1053,7 @@
 			"LongNeckCostume" : True,
 			"Name" : "蛮カラ男",
 			"Author" : "白州いるか",
-			"Package" : "02",
+			"Package" : "02ku",
 			"IsUnlockable" : False,
 			"FPS" : 1,
 			"IsLocalizable" : True
@@ -1082,7 +1082,7 @@
 			"LongNeckCostume" : True,
 			"Name" : "カイジ",
 			"Author" : "白州いるか",
-			"Package" : "02",
+			"Package" : "02ku",
 			"IsUnlockable" : False,
 			"FPS" : 1,
 			"IsLocalizable" : True
@@ -1102,7 +1102,7 @@
 			"MainItem" : "モモンガ",
 			"Name" : "くりまんじゅう",
 			"Author" : "白州いるか",
-			"Package" : "02",
+			"Package" : "02ku",
 			"IsUnlockable" : False,
 			"FPS" : 1,
 			"IsLocalizable" : True
@@ -1132,7 +1132,7 @@
 			"MainItem" : "マテウス２",
 			"Name" : "マテウス３",
 			"Author" : "セオノ",
-			"Package" : "01",
+			"Package" : "01mo",
 			"IsUnlockable" : False,
 			"FPS" : 1,
 			"IsLocalizable" : True
@@ -1166,7 +1166,7 @@
 			"LongNeckCostume" : True,
 			"Name" : "柊紫星２",
 			"Author" : "セオノ",
-			"Package" : "01",
+			"Package" : "01mo",
 			"IsUnlockable" : False,
 			"FPS" : 1,
 			"IsLocalizable" : True
@@ -1190,7 +1190,7 @@
 			"LongNeckCostume" : True,
 			"Name" : "しあん",
 			"Author" : "U次郎",
-			"Package" : "01",
+			"Package" : "01mo",
 			"IsUnlockable" : False,
 			"FPS" : 1,
 			"IsLocalizable" : True
@@ -1209,7 +1209,7 @@
 			"LongNeckCostume" : True,
 			"Name" : "戦車",
 			"Author" : "U次郎",
-			"Package" : "01",
+			"Package" : "01mo",
 			"IsUnlockable" : False,
 			"FPS" : 1,
 			"IsLocalizable" : True
@@ -1233,7 +1233,7 @@
 			"LongNeckCostume" : True,
 			"Name" : "R\.E\.P\.O\.ロボ",
 			"Author" : "U次郎",
-			"Package" : "03",
+			"Package" : "03U",
 			"IsUnlockable" : False,
 			"FPS" : 1,
 			"IsLocalizable" : True
@@ -1252,7 +1252,7 @@
 			"LongNeckCostume" : True,
 			"Name" : "ゆきかぜ",
 			"Author" : "U次郎",
-			"Package" : "01",
+			"Package" : "01mo",
 			"IsUnlockable" : False,
 			"FPS" : 1,
 			"IsLocalizable" : True
@@ -1276,7 +1276,7 @@
 			"LongNeckCostume" : True,
 			"Name" : "さかな",
 			"Author" : "U次郎",
-			"Package" : "03",
+			"Package" : "03U",
 			"IsUnlockable" : False,
 			"FPS" : 1,
 			"IsLocalizable" : True
@@ -1300,7 +1300,7 @@
 			"LongNeckCostume" : True,
 			"Name" : "みおねももあ",
 			"Author" : "U次郎",
-			"Package" : "01",
+			"Package" : "01mo",
 			"IsUnlockable" : False,
 			"FPS" : 1,
 			"IsLocalizable" : True
@@ -1319,7 +1319,7 @@
 			"LongNeckCostume" : True,
 			"Name" : "ゴブリン",
 			"Author" : "U次郎",
-			"Package" : "01",
+			"Package" : "01mo",
 			"IsUnlockable" : False,
 			"FPS" : 1,
 			"IsLocalizable" : True
@@ -1338,7 +1338,7 @@
 			"LongNeckCostume" : True,
 			"Name" : "べじゴブ",
 			"Author" : "U次郎",
-			"Package" : "01",
+			"Package" : "01mo",
 			"IsUnlockable" : False,
 			"FPS" : 1,
 			"IsLocalizable" : True
@@ -1357,7 +1357,7 @@
 			"LongNeckCostume" : True,
 			"Name" : "めい",
 			"Author" : "U次郎",
-			"Package" : "01",
+			"Package" : "01mo",
 			"IsUnlockable" : False,
 			"FPS" : 1,
 			"IsLocalizable" : True
@@ -1376,7 +1376,7 @@
 			"LongNeckCostume" : True,
 			"Name" : "メガスターミー",
 			"Author" : "Ｕ次郎",
-			"Package" : "03",
+			"Package" : "03U",
 			"IsUnlockable" : False,
 			"FPS" : 1,
 			"IsLocalizable" : True
@@ -1400,7 +1400,7 @@
 			"LongNeckCostume" : True,
 			"Name" : "せつ",
 			"Author" : "U次郎",
-			"Package" : "01",
+			"Package" : "01mo",
 			"IsUnlockable" : False,
 			"FPS" : 1,
 			"IsLocalizable" : True
@@ -1424,7 +1424,7 @@
 			"LongNeckCostume" : True,
 			"Name" : "カルキ",
 			"Author" : "U次郎",
-			"Package" : "01",
+			"Package" : "01mo",
 			"IsUnlockable" : False,
 			"FPS" : 1,
 			"IsLocalizable" : True
@@ -1448,7 +1448,7 @@
 			"LongNeckCostume" : True,
 			"Name" : "陽映菜",
 			"Author" : "陽映菜",
-			"Package" : "01",
+			"Package" : "01mo",
 			"IsUnlockable" : False,
 			"FPS" : 1,
 			"IsLocalizable" : True
@@ -1473,7 +1473,7 @@
 			"MainItem" : "陽映菜",
 			"Name" : "陽映菜２",
 			"Author" : "陽映菜",
-			"Package" : "01",
+			"Package" : "01mo",
 			"IsUnlockable" : False,
 			"FPS" : 1,
 			"IsLocalizable" : True
@@ -1497,7 +1497,7 @@
 			"LongNeckCostume" : True,
 			"Name" : "キラ",
 			"Author" : "U次郎",
-			"Package" : "03",
+			"Package" : "03U",
 			"IsUnlockable" : False,
 			"FPS" : 1,
 			"IsLocalizable" : True
@@ -1522,7 +1522,7 @@
 			"MainItem" : "キラ",
 			"Name" : "L",
 			"Author" : "U次郎",
-			"Package" : "03",
+			"Package" : "03U",
 			"IsUnlockable" : False,
 			"FPS" : 1,
 			"IsLocalizable" : True
@@ -1542,7 +1542,7 @@
 			"MainItem" : "キラ",
 			"Name" : "ライト",
 			"Author" : "U次郎",
-			"Package" : "03",
+			"Package" : "03U",
 			"IsUnlockable" : False,
 			"FPS" : 1,
 			"IsLocalizable" : True
@@ -1561,7 +1561,7 @@
 			"LongNeckCostume" : True,
 			"Name" : "ミサ",
 			"Author" : "U次郎",
-			"Package" : "03",
+			"Package" : "03U",
 			"IsUnlockable" : False,
 			"FPS" : 1,
 			"IsLocalizable" : True
@@ -1581,7 +1581,7 @@
 			"MainItem" : "ミサ",
 			"Name" : "ニア",
 			"Author" : "U次郎",
-			"Package" : "03",
+			"Package" : "03U",
 			"IsUnlockable" : False,
 			"FPS" : 1,
 			"IsLocalizable" : True
@@ -1601,7 +1601,7 @@
 			"MainItem" : "ミサ",
 			"Name" : "メロ",
 			"Author" : "U次郎",
-			"Package" : "03",
+			"Package" : "03U",
 			"IsUnlockable" : False,
 			"FPS" : 1,
 			"IsLocalizable" : True
@@ -1620,7 +1620,7 @@
 			"LongNeckCostume" : True,
 			"Name" : "たかてぃん",
 			"Author" : "U次郎",
-			"Package" : "01",
+			"Package" : "01mo",
 			"IsUnlockable" : False,
 			"FPS" : 1,
 			"IsLocalizable" : True
@@ -1645,7 +1645,7 @@
 			"MainItem" : "もからって",
 			"Name" : "もからって服",
 			"Author" : "あやちゃん",
-			"Package" : "01",
+			"Package" : "01mo",
 			"IsUnlockable" : False,
 			"FPS" : 1,
 			"IsLocalizable" : True
@@ -1670,7 +1670,7 @@
 			"MainItem" : "もからって・新",
 			"Name" : "もからって服・新",
 			"Author" : "あやちゃん",
-			"Package" : "01",
+			"Package" : "01mo",
 			"IsUnlockable" : False,
 			"FPS" : 1,
 			"IsLocalizable" : True
@@ -1695,7 +1695,7 @@
 			"MainItem" : "勇者ろっと",
 			"Name" : "勇者ろっと服",
 			"Author" : "あやちゃん",
-			"Package" : "01",
+			"Package" : "01mo",
 			"IsUnlockable" : False,
 			"FPS" : 1,
 			"IsLocalizable" : True
@@ -1720,7 +1720,7 @@
 			"MainItem" : "勇者ろっと",
 			"Name" : "勇者ろっと　眼鏡なし",
 			"Author" : "あやちゃん",
-			"Package" : "01",
+			"Package" : "01mo",
 			"IsUnlockable" : False,
 			"FPS" : 1,
 			"IsLocalizable" : True
@@ -1739,7 +1739,7 @@
 			"LongNeckCostume" : True,
 			"Name" : "リック",
 			"Author" : "Ｕ次郎",
-			"Package" : "01",
+			"Package" : "01mo",
 			"IsUnlockable" : False,
 			"FPS" : 1,
 			"IsLocalizable" : True
@@ -1758,7 +1758,7 @@
 			"LongNeckCostume" : True,
 			"Name" : "コヨミン",
 			"Author" : "Ｕ次郎",
-			"Package" : "01",
+			"Package" : "01mo",
 			"IsUnlockable" : False,
 			"FPS" : 1,
 			"IsLocalizable" : True
@@ -1777,7 +1777,7 @@
 			"LongNeckCostume" : True,
 			"Name" : "な。",
 			"Author" : "Ｕ次郎",
-			"Package" : "01",
+			"Package" : "01mo",
 			"IsUnlockable" : False,
 			"FPS" : 1,
 			"IsLocalizable" : True
@@ -1796,7 +1796,7 @@
 			"LongNeckCostume" : True,
 			"Name" : "れみりあ",
 			"Author" : "Ｕ次郎",
-			"Package" : "01",
+			"Package" : "01mo",
 			"IsUnlockable" : False,
 			"FPS" : 1,
 			"IsLocalizable" : True
@@ -1820,7 +1820,7 @@
 			"LongNeckCostume" : True,
 			"Name" : "みたらん",
 			"Author" : "Ｕ次郎",
-			"Package" : "01",
+			"Package" : "01mo",
 			"IsUnlockable" : False,
 			"FPS" : 1,
 			"IsLocalizable" : True
@@ -1839,7 +1839,7 @@
 			"LongNeckCostume" : True,
 			"Name" : "みな",
 			"Author" : "Ｕ次郎",
-			"Package" : "01",
+			"Package" : "01mo",
 			"IsUnlockable" : False,
 			"FPS" : 1,
 			"IsLocalizable" : True
@@ -1858,7 +1858,7 @@
 			"LongNeckCostume" : True,
 			"Name" : "sig",
 			"Author" : "U次郎",
-			"Package" : "01",
+			"Package" : "01mo",
 			"IsUnlockable" : False,
 			"FPS" : 1,
 			"IsLocalizable" : True
@@ -1882,7 +1882,7 @@
 			"LongNeckCostume" : True,
 			"Name" : "ひゃっくん",
 			"Author" : "U次郎",
-			"Package" : "01",
+			"Package" : "01mo",
 			"IsUnlockable" : False,
 			"FPS" : 1,
 			"IsLocalizable" : True
@@ -1901,7 +1901,7 @@
 			"LongNeckCostume" : True,
 			"Name" : "King_Joe",
 			"Author" : "U次郎",
-			"Package" : "01",
+			"Package" : "01mo",
 			"IsUnlockable" : False,
 			"FPS" : 1,
 			"IsLocalizable" : True
@@ -1920,7 +1920,7 @@
 			"LongNeckCostume" : True,
 			"Name" : "さめめ",
 			"Author" : "U次郎",
-			"Package" : "01",
+			"Package" : "01mo",
 			"IsUnlockable" : False,
 			"FPS" : 1,
 			"IsLocalizable" : True
@@ -1939,7 +1939,7 @@
 			"LongNeckCostume" : True,
 			"Name" : "くみてゃ",
 			"Author" : "U次郎",
-			"Package" : "01",
+			"Package" : "01mo",
 			"IsUnlockable" : False,
 			"FPS" : 1,
 			"IsLocalizable" : True
@@ -1968,7 +1968,7 @@
 			"LongNeckCostume" : True,
 			"Name" : "えいすけ",
 			"Author" : "セオノ",
-			"Package" : "01",
+			"Package" : "01mo",
 			"IsUnlockable" : False,
 			"FPS" : 1,
 			"IsLocalizable" : True
@@ -1988,7 +1988,7 @@
 			"MainItem" : "えいすけ",
 			"Name" : "えいすけ２",
 			"Author" : "U次郎",
-			"Package" : "01",
+			"Package" : "01mo",
 			"IsUnlockable" : False,
 			"FPS" : 1,
 			"IsLocalizable" : True
@@ -2007,7 +2007,7 @@
 			"LongNeckCostume" : True,
 			"Name" : "ELMAS",
 			"Author" : "U次郎",
-			"Package" : "01",
+			"Package" : "01mo",
 			"IsUnlockable" : False,
 			"FPS" : 1,
 			"IsLocalizable" : True
@@ -2026,7 +2026,7 @@
 			"Fixed" : False,
 			"Name" : "U次郎",
 			"Author" : "U次郎",
-			"Package" : "01",
+			"Package" : "01mo",
 			"IsUnlockable" : False,
 			"FPS" : 1,
 			"IsLocalizable" : True
@@ -2048,7 +2048,7 @@
 			"Fixed" : False,
 			"Name" : "米津玄師",
 			"Author" : "U次郎",
-			"Package" : "03",
+			"Package" : "03U",
 			"IsUnlockable" : False,
 			"FPS" : 1,
 			"IsLocalizable" : True
@@ -2075,7 +2075,7 @@
 			"Fixed" : False,
 			"Name" : "ドラゴンズヘルム",
 			"Author" : "黒いるか",
-			"Package" : "02",
+			"Package" : "02ku",
 			"IsUnlockable" : False,
 			"FPS" : 1,
 			"IsLocalizable" : True
@@ -2102,7 +2102,7 @@
 			"Fixed" : False,
 			"Name" : "ドラゴンズヘルム（泣）",
 			"Author" : "黒いるか",
-			"Package" : "02",
+			"Package" : "02ku",
 			"IsUnlockable" : False,
 			"FPS" : 1,
 			"IsLocalizable" : True
@@ -2119,7 +2119,7 @@
 			"Fixed" : False,
 			"Name" : "察しの悪い雨穴",
 			"Author" : "U次郎",
-			"Package" : "03",
+			"Package" : "03U",
 			"IsUnlockable" : False,
 			"FPS" : 1,
 			"IsLocalizable" : True
@@ -2141,7 +2141,7 @@
 			"Fixed" : False,
 			"Name" : "もうさァ！",
 			"Author" : "U次郎",
-			"Package" : "03",
+			"Package" : "03U",
 			"IsUnlockable" : False,
 			"FPS" : 1,
 			"IsLocalizable" : True
@@ -2158,7 +2158,7 @@
 			"Fixed" : False,
 			"Name" : "おみずへア",
 			"Author" : "U次郎",
-			"Package" : "01",
+			"Package" : "01mo",
 			"IsUnlockable" : False,
 			"FPS" : 1,
 			"IsLocalizable" : True
@@ -2180,7 +2180,7 @@
 			"Fixed" : False,
 			"Name" : "いぇすりるヘア",
 			"Author" : "U次郎",
-			"Package" : "01",
+			"Package" : "01mo",
 			"IsUnlockable" : False,
 			"FPS" : 1,
 			"IsLocalizable" : True
@@ -2207,7 +2207,7 @@
 			"Fixed" : False,
 			"Name" : "ながつかヘア",
 			"Author" : "U次郎",
-			"Package" : "01",
+			"Package" : "01mo",
 			"IsUnlockable" : False,
 			"FPS" : 1,
 			"IsLocalizable" : True
@@ -2229,7 +2229,7 @@
 			"Fixed" : False,
 			"Name" : "ややまヘッド",
 			"Author" : "U次郎",
-			"Package" : "01",
+			"Package" : "01mo",
 			"IsUnlockable" : False,
 			"FPS" : 1,
 			"IsLocalizable" : True
@@ -2246,7 +2246,7 @@
 			"Fixed" : False,
 			"Name" : "ZEBANメット",
 			"Author" : "U次郎",
-			"Package" : "01",
+			"Package" : "01mo",
 			"IsUnlockable" : False,
 			"FPS" : 1,
 			"IsLocalizable" : True
@@ -2268,7 +2268,7 @@
 			"Fixed" : False,
 			"Name" : "natsumeヘア",
 			"Author" : "U次郎",
-			"Package" : "01",
+			"Package" : "01mo",
 			"IsUnlockable" : False,
 			"FPS" : 1,
 			"IsLocalizable" : True
@@ -2291,7 +2291,7 @@
 			"MainItem" : "ややまヘッド",
 			"Name" : "ややまヘアー",
 			"Author" : "U次郎",
-			"Package" : "01",
+			"Package" : "01mo",
 			"IsUnlockable" : False,
 			"FPS" : 1,
 			"IsLocalizable" : True
@@ -2309,7 +2309,7 @@
 			"MainItem" : "ややまヘッド",
 			"Name" : "ややまフェイス",
 			"Author" : "U次郎",
-			"Package" : "01",
+			"Package" : "01mo",
 			"IsUnlockable" : False,
 			"FPS" : 1,
 			"IsLocalizable" : True
@@ -2327,7 +2327,7 @@
 			"MainItem" : "べじヘッド",
 			"Name" : "べじヘアー",
 			"Author" : "U次郎",
-			"Package" : "01",
+			"Package" : "01mo",
 			"IsUnlockable" : False,
 			"FPS" : 1,
 			"IsLocalizable" : True
@@ -2345,7 +2345,7 @@
 			"MainItem" : "べじヘッド",
 			"Name" : "べじフェイス",
 			"Author" : "U次郎",
-			"Package" : "01",
+			"Package" : "01mo",
 			"IsUnlockable" : False,
 			"FPS" : 1,
 			"IsLocalizable" : True
@@ -2362,7 +2362,7 @@
 			"Fixed" : False,
 			"Name" : "とあ",
 			"Author" : "U次郎",
-			"Package" : "01",
+			"Package" : "01mo",
 			"IsUnlockable" : False,
 			"FPS" : 1,
 			"IsLocalizable" : True
@@ -2384,7 +2384,7 @@
 			"Fixed" : False,
 			"Name" : "しあん（連装砲）",
 			"Author" : "U次郎",
-			"Package" : "01",
+			"Package" : "01mo",
 			"IsUnlockable" : False,
 			"FPS" : 1,
 			"IsLocalizable" : True
@@ -2401,7 +2401,7 @@
 			"Fixed" : False,
 			"Name" : "べじヘッド",
 			"Author" : "U次郎",
-			"Package" : "01",
+			"Package" : "01mo",
 			"IsUnlockable" : False,
 			"FPS" : 1,
 			"IsLocalizable" : True
@@ -2423,7 +2423,7 @@
 			"Fixed" : False,
 			"Name" : "もからってヘア",
 			"Author" : "あやちゃん",
-			"Package" : "01",
+			"Package" : "01mo",
 			"IsUnlockable" : False,
 			"FPS" : 1,
 			"IsLocalizable" : True
@@ -2446,7 +2446,7 @@
 			"MainItem" : "もからってヘア",
 			"Name" : "もからってヘア　うるうる",
 			"Author" : "あやちゃん",
-			"Package" : "01",
+			"Package" : "01mo",
 			"IsUnlockable" : False,
 			"FPS" : 1,
 			"IsLocalizable" : True
@@ -2468,7 +2468,7 @@
 			"Fixed" : False,
 			"Name" : "もからってヘア・新",
 			"Author" : "あやちゃん",
-			"Package" : "01",
+			"Package" : "01mo",
 			"IsUnlockable" : False,
 			"FPS" : 1,
 			"IsLocalizable" : True
@@ -2490,7 +2490,7 @@
 			"Fixed" : False,
 			"Name" : "ろっとヘッド",
 			"Author" : "あやちゃん",
-			"Package" : "01",
+			"Package" : "01mo",
 			"IsUnlockable" : False,
 			"FPS" : 1,
 			"IsLocalizable" : True
@@ -2513,7 +2513,7 @@
 			"MainItem" : "ろっとヘッド",
 			"Name" : "ろっとヘッド　タバコ付き",
 			"Author" : "あやちゃん",
-			"Package" : "01",
+			"Package" : "01mo",
 			"IsUnlockable" : False,
 			"FPS" : 1,
 			"IsLocalizable" : True
@@ -2536,7 +2536,7 @@
 			"MainItem" : "ろっとヘッド",
 			"Name" : "ろっとヘルム",
 			"Author" : "あやちゃん",
-			"Package" : "01",
+			"Package" : "01mo",
 			"IsUnlockable" : False,
 			"FPS" : 1,
 			"IsLocalizable" : True
@@ -2559,7 +2559,7 @@
 			"MainItem" : "もからってヘア・新",
 			"Name" : "もからってヘア・新うるうる",
 			"Author" : "あやちゃん",
-			"Package" : "01",
+			"Package" : "01mo",
 			"IsUnlockable" : False,
 			"FPS" : 1,
 			"IsLocalizable" : True
@@ -2576,7 +2576,7 @@
 			"Fixed" : False,
 			"Name" : "リック",
 			"Author" : "Ｕ次郎",
-			"Package" : "01",
+			"Package" : "01mo",
 			"IsUnlockable" : False,
 			"FPS" : 1,
 			"IsLocalizable" : True
@@ -2598,7 +2598,7 @@
 			"Fixed" : False,
 			"Name" : "すずりん",
 			"Author" : "Ｕ次郎",
-			"Package" : "01",
+			"Package" : "01mo",
 			"IsUnlockable" : False,
 			"FPS" : 1,
 			"IsLocalizable" : True
@@ -2615,7 +2615,7 @@
 			"Fixed" : False,
 			"Name" : "コヨミン",
 			"Author" : "Ｕ次郎",
-			"Package" : "01",
+			"Package" : "01mo",
 			"IsUnlockable" : False,
 			"FPS" : 1,
 			"IsLocalizable" : True
@@ -2633,7 +2633,7 @@
 			"MainItem" : "U次郎",
 			"Name" : "U次郎　アバター",
 			"Author" : "Ｕ次郎",
-			"Package" : "01",
+			"Package" : "01mo",
 			"IsUnlockable" : False,
 			"FPS" : 1,
 			"IsLocalizable" : True
@@ -2649,7 +2649,7 @@
 			"AdaptiveInFront" : True,
 			"Name" : "もかプレート",
 			"Author" : "Mocha",
-			"Package" : "01",
+			"Package" : "01mo",
 			"IsUnlockable" : False,
 			"FPS" : 1,
 			"IsLocalizable" : True
@@ -2663,7 +2663,7 @@
 			"AdaptiveInFront" : True,
 			"Name" : "スプラ★MOCHA",
 			"Author" : "chimaru",
-			"Package" : "01",
+			"Package" : "01mo",
 			"IsUnlockable" : False,
 			"FPS" : 1,
 			"IsLocalizable" : True
@@ -2677,7 +2677,7 @@
 			"AdaptiveInFront" : True,
 			"Name" : "スプラ★Itoko",
 			"Author" : "chimaru",
-			"Package" : "01",
+			"Package" : "01mo",
 			"IsUnlockable" : False,
 			"FPS" : 1,
 			"IsLocalizable" : True
@@ -2691,7 +2691,7 @@
 			"AdaptiveInFront" : True,
 			"Name" : "もか★ペア",
 			"Author" : "chimaru",
-			"Package" : "01",
+			"Package" : "01mo",
 			"IsUnlockable" : False,
 			"FPS" : 1,
 			"IsLocalizable" : True
@@ -2705,7 +2705,7 @@
 			"AdaptiveInFront" : True,
 			"Name" : "マテウス",
 			"Author" : "Mocha",
-			"Package" : "01",
+			"Package" : "01mo",
 			"IsUnlockable" : False,
 			"FPS" : 1,
 			"IsLocalizable" : True
@@ -2719,7 +2719,7 @@
 			"AdaptiveInFront" : True,
 			"Name" : "もかプレート２",
 			"Author" : "Mocha",
-			"Package" : "01",
+			"Package" : "01mo",
 			"IsUnlockable" : False,
 			"FPS" : 1,
 			"IsLocalizable" : True
@@ -2733,7 +2733,7 @@
 			"AdaptiveInFront" : True,
 			"Name" : "ろっとプレート【勇者版】",
 			"Author" : "Mocha",
-			"Package" : "01",
+			"Package" : "01mo",
 			"IsUnlockable" : False,
 			"FPS" : 1,
 			"IsLocalizable" : True
@@ -2747,7 +2747,7 @@
 			"AdaptiveInFront" : True,
 			"Name" : "Mocha＆Yuki",
 			"Author" : "Mocha",
-			"Package" : "01",
+			"Package" : "01mo",
 			"IsUnlockable" : False,
 			"FPS" : 1,
 			"IsLocalizable" : True
@@ -2761,7 +2761,7 @@
 			"AdaptiveInFront" : True,
 			"Name" : "もかポケ（ピンク）",
 			"Author" : "Mocha",
-			"Package" : "01",
+			"Package" : "01mo",
 			"IsUnlockable" : False,
 			"FPS" : 1,
 			"IsLocalizable" : True
@@ -2775,7 +2775,7 @@
 			"AdaptiveInFront" : True,
 			"Name" : "もかポケ（ブルー）",
 			"Author" : "Mocha",
-			"Package" : "01",
+			"Package" : "01mo",
 			"IsUnlockable" : False,
 			"FPS" : 1,
 			"IsLocalizable" : True
@@ -2789,7 +2789,7 @@
 			"AdaptiveInFront" : True,
 			"Name" : "AOI",
 			"Author" : "Mocha",
-			"Package" : "01",
+			"Package" : "01mo",
 			"IsUnlockable" : False,
 			"FPS" : 1,
 			"IsLocalizable" : True
@@ -2803,7 +2803,7 @@
 			"AdaptiveInFront" : True,
 			"Name" : "Piano",
 			"Author" : "Mocha",
-			"Package" : "01",
+			"Package" : "01mo",
 			"IsUnlockable" : False,
 			"FPS" : 1,
 			"IsLocalizable" : True
@@ -2817,7 +2817,7 @@
 			"AdaptiveInFront" : True,
 			"Name" : "マッスルクルー",
 			"Author" : "U次郎",
-			"Package" : "03",
+			"Package" : "03U",
 			"IsUnlockable" : False,
 			"FPS" : 1,
 			"IsLocalizable" : True
@@ -2831,7 +2831,7 @@
 			"AdaptiveInFront" : True,
 			"Name" : "CHerNO3",
 			"Author" : "mocha",
-			"Package" : "01",
+			"Package" : "01mo",
 			"IsUnlockable" : False,
 			"FPS" : 1,
 			"IsLocalizable" : True
@@ -2845,7 +2845,7 @@
 			"AdaptiveInFront" : True,
 			"Name" : "ポケットペア？知りませんね。",
 			"Author" : "U次郎",
-			"Package" : "03",
+			"Package" : "03U",
 			"IsUnlockable" : False,
 			"FPS" : 1,
 			"IsLocalizable" : True
@@ -2859,7 +2859,7 @@
 			"AdaptiveInFront" : True,
 			"Name" : "このプレートなんか変・・",
 			"Author" : "U次郎",
-			"Package" : "03",
+			"Package" : "03U",
 			"IsUnlockable" : False,
 			"FPS" : 1,
 			"IsLocalizable" : True
@@ -2873,7 +2873,7 @@
 			"AdaptiveInFront" : True,
 			"Name" : "洗脳タイム",
 			"Author" : "U次郎",
-			"Package" : "03",
+			"Package" : "03U",
 			"IsUnlockable" : False,
 			"FPS" : 1,
 			"IsLocalizable" : True
@@ -2887,7 +2887,7 @@
 			"AdaptiveInFront" : True,
 			"Name" : "ドアラクール",
 			"Author" : "U次郎",
-			"Package" : "04",
+			"Package" : "04D",
 			"IsUnlockable" : False,
 			"FPS" : 1,
 			"IsLocalizable" : True
@@ -2901,7 +2901,7 @@
 			"AdaptiveInFront" : True,
 			"Name" : "ダディクール！！！",
 			"Author" : "U次郎",
-			"Package" : "03",
+			"Package" : "03U",
 			"IsUnlockable" : False,
 			"FPS" : 1,
 			"IsLocalizable" : True
@@ -2915,7 +2915,7 @@
 			"AdaptiveInFront" : True,
 			"Name" : "しゃおろん",
 			"Author" : "U次郎",
-			"Package" : "04",
+			"Package" : "04D",
 			"IsUnlockable" : False,
 			"FPS" : 1,
 			"IsLocalizable" : True
@@ -2929,7 +2929,7 @@
 			"AdaptiveInFront" : True,
 			"Name" : "You_Deer",
 			"Author" : "U次郎",
-			"Package" : "03",
+			"Package" : "03U",
 			"IsUnlockable" : False,
 			"FPS" : 1,
 			"IsLocalizable" : True
@@ -2943,7 +2943,7 @@
 			"AdaptiveInFront" : True,
 			"Name" : "らんらんるー",
 			"Author" : "U次郎",
-			"Package" : "03",
+			"Package" : "03U",
 			"IsUnlockable" : False,
 			"FPS" : 1,
 			"IsLocalizable" : True
@@ -2957,7 +2957,7 @@
 			"AdaptiveInFront" : True,
 			"Name" : "走る執事長BB",
 			"Author" : "U次郎",
-			"Package" : "01",
+			"Package" : "01mo",
 			"IsUnlockable" : False,
 			"FPS" : 1,
 			"IsLocalizable" : True
@@ -2971,7 +2971,7 @@
 			"AdaptiveInFront" : True,
 			"Name" : "そんなに怖いか？",
 			"Author" : "U次郎",
-			"Package" : "01",
+			"Package" : "01mo",
 			"IsUnlockable" : False,
 			"FPS" : 1,
 			"IsLocalizable" : True
@@ -2985,7 +2985,7 @@
 			"AdaptiveInFront" : True,
 			"Name" : "リザードンはいうことをきかない",
 			"Author" : "U次郎",
-			"Package" : "01",
+			"Package" : "01mo",
 			"IsUnlockable" : False,
 			"FPS" : 1,
 			"IsLocalizable" : True
@@ -2999,7 +2999,7 @@
 			"AdaptiveInFront" : True,
 			"Name" : "バイバイみんな",
 			"Author" : "U次郎",
-			"Package" : "01",
+			"Package" : "01mo",
 			"IsUnlockable" : False,
 			"FPS" : 1,
 			"IsLocalizable" : True
@@ -3013,7 +3013,7 @@
 			"AdaptiveInFront" : True,
 			"Name" : "ヨシ！",
 			"Author" : "U次郎",
-			"Package" : "01",
+			"Package" : "01mo",
 			"IsUnlockable" : False,
 			"FPS" : 1,
 			"IsLocalizable" : True
@@ -3027,7 +3027,7 @@
 			"AdaptiveInFront" : True,
 			"Name" : "ぎろんのにがてなひと",
 			"Author" : "U次郎",
-			"Package" : "01",
+			"Package" : "01mo",
 			"IsUnlockable" : False,
 			"FPS" : 1,
 			"IsLocalizable" : True
@@ -3041,7 +3041,7 @@
 			"AdaptiveInFront" : True,
 			"Name" : "そんなに怖いか？2",
 			"Author" : "U次郎",
-			"Package" : "01",
+			"Package" : "01mo",
 			"IsUnlockable" : False,
 			"FPS" : 1,
 			"IsLocalizable" : True
@@ -3055,7 +3055,7 @@
 			"AdaptiveInFront" : True,
 			"Name" : "超\(スーパー\)べじ",
 			"Author" : "U次郎",
-			"Package" : "01",
+			"Package" : "01mo",
 			"IsUnlockable" : False,
 			"FPS" : 1,
 			"IsLocalizable" : True
@@ -3069,7 +3069,7 @@
 			"AdaptiveInFront" : True,
 			"Name" : "地獄からの使者",
 			"Author" : "U次郎",
-			"Package" : "01",
+			"Package" : "01mo",
 			"IsUnlockable" : False,
 			"FPS" : 1,
 			"IsLocalizable" : True
@@ -3083,7 +3083,7 @@
 			"AdaptiveInFront" : True,
 			"Name" : "すり替えておいたのさ！",
 			"Author" : "U次郎",
-			"Package" : "01",
+			"Package" : "01mo",
 			"IsUnlockable" : False,
 			"FPS" : 1,
 			"IsLocalizable" : True
@@ -3097,7 +3097,7 @@
 			"AdaptiveInFront" : True,
 			"Name" : "プリンゥゥァア゛ー!!!!",
 			"Author" : "U次郎",
-			"Package" : "01",
+			"Package" : "01mo",
 			"IsUnlockable" : False,
 			"FPS" : 1,
 			"IsLocalizable" : True
@@ -3111,7 +3111,7 @@
 			"AdaptiveInFront" : True,
 			"Name" : "もからって_お誕生日！",
 			"Author" : "U次郎",
-			"Package" : "01",
+			"Package" : "01mo",
 			"IsUnlockable" : False,
 			"FPS" : 1,
 			"IsLocalizable" : True
@@ -3125,7 +3125,7 @@
 			"AdaptiveInFront" : True,
 			"Name" : "誕プレとかないんか？",
 			"Author" : "U次郎",
-			"Package" : "01",
+			"Package" : "01mo",
 			"IsUnlockable" : False,
 			"FPS" : 1,
 			"IsLocalizable" : True
@@ -3139,7 +3139,7 @@
 			"AdaptiveInFront" : True,
 			"Name" : "メロリンすうがくしゃ",
 			"Author" : "U次郎",
-			"Package" : "01",
+			"Package" : "01mo",
 			"IsUnlockable" : False,
 			"FPS" : 1,
 			"IsLocalizable" : True
@@ -3153,7 +3153,7 @@
 			"AdaptiveInFront" : True,
 			"Name" : "レモッカ",
 			"Author" : "Mocha",
-			"Package" : "01",
+			"Package" : "01mo",
 			"IsUnlockable" : False,
 			"FPS" : 1,
 			"IsLocalizable" : True
@@ -3167,7 +3167,7 @@
 			"AdaptiveInFront" : True,
 			"Name" : "ベジスカー",
 			"Author" : "Mocha",
-			"Package" : "01",
+			"Package" : "01mo",
 			"IsUnlockable" : False,
 			"FPS" : 1,
 			"IsLocalizable" : True
@@ -3181,7 +3181,7 @@
 			"AdaptiveInFront" : True,
 			"Name" : "モカドラゴンズロゴ",
 			"Author" : "Mocha",
-			"Package" : "01",
+			"Package" : "01mo",
 			"IsUnlockable" : False,
 			"FPS" : 1,
 			"IsLocalizable" : True
@@ -3195,7 +3195,7 @@
 			"AdaptiveInFront" : True,
 			"Name" : "Happy_Birthday_！",
 			"Author" : "Mocha",
-			"Package" : "01",
+			"Package" : "01mo",
 			"IsUnlockable" : False,
 			"FPS" : 1,
 			"IsLocalizable" : True
@@ -3209,7 +3209,7 @@
 			"AdaptiveInFront" : True,
 			"Name" : "もかべじ",
 			"Author" : "Mocha",
-			"Package" : "05",
+			"Package" : "05c",
 			"IsUnlockable" : False,
 			"FPS" : 1,
 			"IsLocalizable" : True
@@ -3223,7 +3223,7 @@
 			"AdaptiveInFront" : True,
 			"Name" : "おみず柊紫星",
 			"Author" : "Mocha",
-			"Package" : "05",
+			"Package" : "05c",
 			"IsUnlockable" : False,
 			"FPS" : 1,
 			"IsLocalizable" : True
@@ -3237,7 +3237,7 @@
 			"AdaptiveInFront" : True,
 			"Name" : "マテライザーめい",
 			"Author" : "Mocha",
-			"Package" : "05",
+			"Package" : "05c",
 			"IsUnlockable" : False,
 			"FPS" : 1,
 			"IsLocalizable" : True
@@ -3251,7 +3251,7 @@
 			"AdaptiveInFront" : True,
 			"Name" : "椎名雪花ホビーニック",
 			"Author" : "Mocha",
-			"Package" : "05",
+			"Package" : "05c",
 			"IsUnlockable" : False,
 			"FPS" : 1,
 			"IsLocalizable" : True
@@ -3265,7 +3265,7 @@
 			"AdaptiveInFront" : True,
 			"Name" : "いぇすりるばんちゃん",
 			"Author" : "Mocha",
-			"Package" : "05",
+			"Package" : "05c",
 			"IsUnlockable" : False,
 			"FPS" : 1,
 			"IsLocalizable" : True
@@ -3279,7 +3279,7 @@
 			"AdaptiveInFront" : True,
 			"Name" : "れみりあエドガー",
 			"Author" : "Mocha",
-			"Package" : "05",
+			"Package" : "05c",
 			"IsUnlockable" : False,
 			"FPS" : 1,
 			"IsLocalizable" : True
@@ -3293,7 +3293,7 @@
 			"AdaptiveInFront" : True,
 			"Name" : "トキマモ_ユグド・リベル",
 			"Author" : "Mocha",
-			"Package" : "05",
+			"Package" : "05c",
 			"IsUnlockable" : False,
 			"FPS" : 1,
 			"IsLocalizable" : True
@@ -3307,7 +3307,7 @@
 			"AdaptiveInFront" : True,
 			"Name" : "King_Joeくらりす",
 			"Author" : "Mocha",
-			"Package" : "05",
+			"Package" : "05c",
 			"IsUnlockable" : False,
 			"FPS" : 1,
 			"IsLocalizable" : True
@@ -3321,7 +3321,7 @@
 			"AdaptiveInFront" : True,
 			"Name" : "りーすた_桜ふくろう",
 			"Author" : "Mocha",
-			"Package" : "05",
+			"Package" : "05c",
 			"IsUnlockable" : False,
 			"FPS" : 1,
 			"IsLocalizable" : True
@@ -3335,7 +3335,7 @@
 			"AdaptiveInFront" : True,
 			"Name" : "な。ぺぴゅう",
 			"Author" : "Mocha",
-			"Package" : "05",
+			"Package" : "05c",
 			"IsUnlockable" : False,
 			"FPS" : 1,
 			"IsLocalizable" : True
@@ -3349,7 +3349,7 @@
 			"AdaptiveInFront" : True,
 			"Name" : "ELMAS_Ｕ次郎",
 			"Author" : "Mocha",
-			"Package" : "05",
+			"Package" : "05c",
 			"IsUnlockable" : False,
 			"FPS" : 1,
 			"IsLocalizable" : True
@@ -3363,7 +3363,7 @@
 			"AdaptiveInFront" : True,
 			"Name" : "クルーやりますねスギィ！",
 			"Author" : "U次郎",
-			"Package" : "03",
+			"Package" : "03U",
 			"IsUnlockable" : False,
 			"FPS" : 1,
 			"IsLocalizable" : True
@@ -3385,7 +3385,7 @@
 		},
 		{
 			"Author": "もか",
-			"Package": "01",
+			"Package": "01mo",
 			"Name": "GG",
 			"FPS":"1",
 			"Adaptive" : "true",
@@ -3398,31 +3398,31 @@
 	],
 	"Packages" : [
 		{
-			"Package" : "01",
+			"Package" : "01mo",
 			"Format" : "もからって船",
 			"Priority" : 1,
 			"IsLocalizable" : True
 		},
 		{
-			"Package" : "02",
+			"Package" : "02ku",
 			"Format" : "黒いるかHATS",
 			"Priority" : 1,
 			"IsLocalizable" : True
 		},
 		{
-			"Package" : "03",
+			"Package" : "03U",
 			"Format" : "U次郎の趣味",
 			"Priority" : 1,
 			"IsLocalizable" : True
 		},
 		{
-			"Package" : "04",
+			"Package" : "04D",
 			"Format" : "ドラゴンズ",
 			"Priority" : 1,
 			"IsLocalizable" : True
 		},
 		{
-			"Package" : "05",
+			"Package" : "05c",
 			"Format" : "カップルあもあす",
 			"Priority" : 1,
 			"IsLocalizable" : True
